@@ -1,4 +1,5 @@
-# Seal of Righteousness (SoR)
+# Seal of Righteousness (SoR) ![Seal of Righteousness Icon](https://wow.zamimg.com/images/wow/icons/large/ability_thunderbolt.jpg)
+
 
 ## Overview
 Seal of Righteousness (SoR) deals **Holy damage** that scales with its rank, your player level, weapon speed, weapon type, and talents. It also has a **Spell Power (SP) contribution** that effectively totals **20% SP** for ranks 3 and above due to double scaling.
