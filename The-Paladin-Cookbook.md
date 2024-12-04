@@ -14,7 +14,7 @@ A high-level overview of Classic WoW’s combat system, with a focus on how Pala
 ## 2. Ability Breakdowns
 Detailed analysis of Paladin abilities, organized for clarity:
 - **Seals**
-  - Seal of Righteousness (SoR)
+  - [Seal of Righteousness (SoR)](https://github.com/hypernormalisation/vanilla-paladin/wiki/Seal-of-Righteousness)
   - Seal of Command (SoC)
   - Seal of Wisdom
   - Seal of Light
