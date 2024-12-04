@@ -1,4 +1,4 @@
-![Seal of Righteousness Icon](https://wow.zamimg.com/images/wow/icons/large/ability_thunderbolt.jpg) # Seal of Righteousness (SoR)
+# ![Seal of Righteousness Icon](https://wow.zamimg.com/images/wow/icons/large/ability_thunderbolt.jpg) Seal of Righteousness (SoR)
 
 
 ## Overview
